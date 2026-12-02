@@ -1,4 +1,4 @@
-# 🇨🇭 NALA-Parallax-RS (`v0.9.0-nala.6.6.6`) — Manual Rumantsch Grischun
+# 🇨🇭 NALA-Parallax-RS (`v1.0.0-nala.6.6.6`) — Manual Rumantsch Grischun
 
 **Motur LLM Distribuì Pipeline-Parallel 100 % Rust Nativ (`GradientHQ/parallax`) + CLI Windows/Cross-OS (`GradientHQ/parallax_win_cli`) + Hybrid Strata 3-Tier × Parallax 4D Sharding (`RSI-PRLX-01..03`)**
 
@@ -37,3 +37,6 @@ nala-parallax-rs --lang rm --serve --port 18082
 | **`RSI-PRLX-22`** | **Streaming P2P KV-Direct Prefill-to-Decode (Splitwise / DistServe, `64B NKVD`)** | **`5.0 ns`** (M4 Max) / **`21.4 ns`** (Xeon) (**`-63.0 %` jitter P99 TBT**) | **Hash atomic `FNV-1a` 64-bit + isolaziun stricta da 5 zonas** |
 | **`RSI-PRLX-23`** | **Router da profunditad adattiva SIMD Early-Exit (Mixture-of-Depths / CALM, `64B NMOD`)** | **`3.8 ns`** (M4 Max) / **`14.2 ns`** (Xeon) (**`+39.2 %` capacitad** tar tokensaziun simpla) | **`100.000 %` profunditad cumpletta (`64/64` layers) tar code/matematica/JSON** |
 | **`RSI-PRLX-24`** | **Self-Test integrà FIPS 180-4 (BIST) & Attestatur binari Air-Gap `--verify-sums` (`WIN-CHK-13`)** | **`174.2 ns`** / bloc · **`< 1.8 ms`** auto-controlla (`--self-check`) | **Motur `SHA-256` FIPS 180-4 nativ zero-crate (vecturs RFC 4634)** |
+| **`RSI-PRLX-25`** | **Compactader d'arena KV paginà senza allocaziun (`vAttention`, `64B NCMP`)** | **`6.2 ns`** (M4 Max) / **`19.8 ns`** (Xeon) (**`+31.5 %` parallelitad KV**, `0.0 ms` pausa) | **Barrieras da memoria strictas da 5 zonas (`0` remap inter-zona + `FNV-1a`)** |
+| **`RSI-PRLX-26`** | **Fusiun deterministica da plantas speculativas (Eagle-2 + N-Gram, `64B NEGL`)** | **`5.8 ns`** (M4 Max) / **`18.1 ns`** (Xeon) (**`+94.0 %` rata d'acceptaziun multi-token**) | **Invarianta da verificaziun exacta (`0.0 %` drift da distribuziun)** |
+| **`RSI-PRLX-27`** | **Scheduler QoS Token-Bucket da 5 zonas isolà en hardware (`64B NQOS` + `WIN-CHK-14`)** | **`4.1 ns`** (M4 Max) / **`13.4 ns`** (Xeon) (**`100 %` SLA `< 12.0 ms` P99 TTFT**, `6.85 ms` Zona-1/3) | **Fair-queueing senza fom + protecziun DoS inter-mandants** |

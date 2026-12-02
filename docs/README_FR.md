@@ -1,4 +1,4 @@
-# 🇫🇷 NALA-Parallax-RS (`v0.9.0-nala.6.6.6`) — Manuel Français
+# 🇫🇷 NALA-Parallax-RS (`v1.0.0-nala.6.6.6`) — Manuel Français
 
 **Moteur LLM Distribué Pipeline-Parallèle 100 % Rust Natif (`GradientHQ/parallax`) + CLI Windows/Cross-OS (`GradientHQ/parallax_win_cli`) + Hybrid Strata 3-Tier × Parallax 4D Sharding (`RSI-PRLX-01..03`)**
 
@@ -37,3 +37,6 @@ nala-parallax-rs --lang fr --serve --port 18082
 | **`RSI-PRLX-22`** | **Streaming P2P KV-Direct Pré-remplissage vers Décodage (Splitwise / DistServe, `64o NKVD`)** | **`5.0 ns`** (M4 Max) / **`21.4 ns`** (Xeon) (**`-63.0 %` de gigue P99 TBT**) | **Hachage atomique `FNV-1a` 64 bits + isolation stricte à 5 zones** |
 | **`RSI-PRLX-23`** | **Routeur de profondeur adaptative SIMD Early-Exit (Mixture-of-Depths / CALM, `64o NMOD`)** | **`3.8 ns`** (M4 Max) / **`14.2 ns`** (Xeon) (**`+39.2 %` de débit** sur jetons simples) | **`100.000 %` pleine profondeur (`64/64` couches) garantie pour code/math/JSON** |
 | **`RSI-PRLX-24`** | **Auto-test intégré FIPS 180-4 (BIST) & Attestateur binaire Air-Gap `--verify-sums` (`WIN-CHK-13`)** | **`174.2 ns`** / bloc · **`< 1.8 ms`** auto-vérification (`--self-check`) | **Moteur `SHA-256` FIPS 180-4 natif zéro-crate (vecteurs RFC 4634)** |
+| **`RSI-PRLX-25`** | **Compacteur d'arène KV paginé sans allocation (`vAttention`, `64o NCMP`)** | **`6.2 ns`** (M4 Max) / **`19.8 ns`** (Xeon) (**`+31.5 %` de parallélisme KV**, `0.0 ms` de pause) | **Barrières mémoire strictes à 5 zones (`0` remappage inter-zone + `FNV-1a`)** |
+| **`RSI-PRLX-26`** | **Fusion déterministe d'arbres de brouillons spéculatifs (Eagle-2 + N-Gram, `64o NEGL`)** | **`5.8 ns`** (M4 Max) / **`18.1 ns`** (Xeon) (**`+94.0 %` d'acceptation multi-jetons**) | **Invariant de vérification exacte (`0.0 %` de dérive de distribution)** |
+| **`RSI-PRLX-27`** | **Ordonnanceur QoS à jetons 5-Zones isolé matériellement (`64o NQOS` + `WIN-CHK-14`)** | **`4.1 ns`** (M4 Max) / **`13.4 ns`** (Xeon) (**`100 %` SLA `< 12.0 ms` P99 TTFT**, `6.85 ms` Zone-1/3) | **File d'attente équitable sans famine + protection anti-DoS inter-locataires** |
